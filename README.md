@@ -87,8 +87,7 @@ library. Copying a skill into a remote environment does not expose local files.
 [Hermes Agent](https://hermes-agent.nousresearch.com) 0.23.0 or later: the
 skill plus two small MCP servers (search and research, 15 tools in all) that run
 the installed `uoink mcp`. Hermes asks before captures, notes and research
-steps, and hides the tools when Uoink 3.15.1 or later is not installed. Install
-Uoink first, then:
+steps. Install Uoink 3.15.0 or later first, then run these commands.
 
 ```bash
 hermes plugins install ryanbiddy/uoink-agent-kit/plugins/hermes-uoink --no-enable
@@ -205,9 +204,10 @@ The Zing skill folders are copies of `skills/zing` and `skills/uoink-zing` in
 the [Zing repository](https://github.com/ryanbiddy/zing); `plugins/zing/SOURCE.md`
 records the commit they were copied from.
 
-Before publication, run locally:
+Before publishing, run these checks from the root of `uoink-agent-kit`.
 
 ```powershell
-claude plugin validate ./agent-kit
-claude plugin validate ./agent-kit/plugins/uoink
+claude plugin validate .
+claude plugin validate ./plugins/uoink
+claude plugin validate ./plugins/zing
 ```
