@@ -37,12 +37,12 @@ Two MCP servers, both started with `uoink mcp` over stdio:
 
 | Server | Uoink toolset | Tools |
 |---|---|---|
-| `uoink` | `search` (9 tools) | `uoink_url` (capture a video link), `uoink_note`, `search_library`, `get_library_item`, `read_library_resource`, `search_clips`, `get_citation_map`, `list_recent_uoinks`, `get_transcript` |
+| `uoink` | `search` (9 tools) | `uoink_url` (capture a video or Hacker News link), `uoink_note`, `search_library`, `get_library_item`, `read_library_resource`, `search_clips`, `get_citation_map`, `list_recent_uoinks`, `get_transcript` |
 | `uoink-research` | `research` (7 tools) | `research_start`, `research_discover`, `research_capture`, `research_status`, `research_evidence`, `research_publish`, `uoink_url` |
 
-That is 15 distinct tools instead of the 99 in Uoink's full set. Capturing a web
-page, a Reddit thread or a podcast feed is not in this small set; run
-`uoink capture "URL"` in a terminal for those, or switch to the full set (below).
+The two servers share `uoink_url`, giving you 15 distinct tools. To capture a web
+page, a Reddit thread or a podcast feed, run `uoink capture "URL"` in a
+terminal or switch to the full set below.
 
 The `uoink` skill tells the agent to search before capturing, to quote only text
 a tool returned, to cite the saved timestamp, and how to run a research pass.
@@ -54,10 +54,11 @@ that is not marked read-only: captures, notes and the research steps. Searching
 and reading the library do not ask. Captures can take several minutes, so the
 `uoink` server waits up to 15 minutes for a call and `uoink-research` up to 5.
 
-### Use all 99 tools
+### Use the full toolset
 
-Add a server with the same name to `~/.hermes/config.yaml`; it replaces the
-package's entry:
+Uoink 3.21.0 includes 100 tools. To use them in Hermes, add or update the
+`uoink` entry under `mcp_servers` in `~/.hermes/config.yaml`. This overrides
+the plugin’s search server. Keep your other server entries.
 
 ```yaml
 mcp_servers:
