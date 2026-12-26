@@ -56,7 +56,7 @@ and reading the library do not ask. Captures can take several minutes, so the
 
 ### Use the full toolset
 
-Uoink 3.21.0 includes 100 tools. To use them in Hermes, add or update the
+Uoink 3.22.0 includes 100 tools. To use them in Hermes, add or update the
 `uoink` entry under `mcp_servers` in `~/.hermes/config.yaml`. This overrides
 the plugin’s search server. Keep your other server entries.
 
